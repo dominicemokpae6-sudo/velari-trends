@@ -1,0 +1,10 @@
+require("dotenv").config();
+const express = require("express");
+const path = require("path");
+const verifyPayment = require("./api/verify-payment");
+const app = express();
+app.use(express.json());
+app.use("/api/verify-payment", (req, res) => verifyPayment(req, res));
+app.use(express.static(path.join(__dirname)));
+const port = process.env.PORT || 3000;
+app.listen(port, () => console.log(`VELARI TRENDS running at http://localhost:${port}`));

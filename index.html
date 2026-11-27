@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0" id="themeColorMeta">
+  <link rel="icon" type="image/jpeg" href="assets/velari-monogram.jpg">
+  <meta name="description" content="VELARI TRENDS — Style beyond trends. Discover elevated everyday fashion in Lagos, Nigeria.">
+  <title>VELARI TRENDS — Style Beyond Trends</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+<body>
+  <div class="loader" id="loader" aria-label="Loading VELARI TRENDS">
+    <div class="brand-seal loader-seal"><img src="assets/velari-monogram.jpg" alt="VELARI TRENDS crown monogram"></div>
+    <div class="loader-word">VELARI <span>TRENDS</span></div>
+    <div class="loader-line"><i></i></div>
+    <small>STYLE BEYOND TRENDS</small>
+  </div>
+
+  <div class="announcement">COMPLIMENTARY STYLE ADVICE · LAGOS DELIVERY AVAILABLE</div>
+  <header class="site-header">
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu"><span></span><span></span></button>
+    <a class="brand" href="#home" aria-label="Velari Trends home">
+      <span class="brand-seal"><img src="assets/velari-monogram.jpg" alt=""></span>
+      <span class="brand-type"><strong>VELARI</strong><em>TRENDS</em></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#shop">Shop all</a><a href="#collections">Collections</a><a href="#story">Our story</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+    <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark theme" title="Switch theme"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">DARK</span></button>
+    <button class="bag-button" id="bagOpen" aria-label="Open shopping bag">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+      <span>Bag</span><b id="bagCount">0</b>
+    </button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="#shop">Shop all <span>↗</span></a><a href="#collections">Collections <span>↗</span></a><a href="#story">Our story <span>↗</span></a><a href="#contact">Contact <span>↗</span></a>
+    <small>STYLE BEYOND TRENDS · LAGOS, NIGERIA</small>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-slides">
+        <article class="hero-slide active" style="--hero:url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=2000&q=90')"></article>
+        <article class="hero-slide" style="--hero:url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=2000&q=90')"></article>
+        <article class="hero-slide" style="--hero:url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=2000&q=90')"></article>
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow light">THE VELARI EDIT · 2026</p>
+        <h1>Style that<br><i>speaks</i> for you.</h1>
+        <p class="hero-sub">Thoughtfully selected pieces. Effortless confidence.<br>Find the look that feels like you.</p>
+        <a class="button button-gold" href="#shop">DISCOVER THE COLLECTION <span>↗</span></a>
+      </div>
+      <div class="hero-bottom"><span>01 — 03</span><div class="slide-dots"><button class="active" data-slide="0" aria-label="Slide 1"></button><button data-slide="1" aria-label="Slide 2"></button><button data-slide="2" aria-label="Slide 3"></button></div><span>LAGOS · NIGERIA</span></div>
+      <div class="hero-vertical">VELARI TRENDS — STYLE BEYOND TRENDS</div>
+    </section>
+
+    <section class="intro section-pad">
+      <p class="eyebrow">MORE THAN WHAT YOU WEAR</p>
+      <h2>Make every day<br><i>a statement.</i></h2>
+      <p>From everyday essentials to pieces that turn heads, discover fashion made for your kind of confidence.</p>
+      <div class="gold-rule"></div>
+    </section>
+
+    <section class="collections section-pad" id="collections">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR EXPRESSION</p><h2>Explore the edit</h2></div><a href="#shop" class="text-link">VIEW EVERYTHING ↗</a></div>
+      <div class="collection-grid">
+        <a class="collection-card collection-large" href="#shop" data-filter-link="Clothing"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1100&q=85" alt="Fashion clothing edit"><span>01 / THE WARDROBE</span><h3>Clothing <i>↗</i></h3></a>
+        <a class="collection-card" href="#shop" data-filter-link="Footwear"><img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=85" alt="Footwear collection"><span>02 / STEP OUT</span><h3>Footwear <i>↗</i></h3></a>
+        <a class="collection-card" href="#shop" data-filter-link="Accessories"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=85" alt="Fashion accessories"><span>03 / THE FINISHING TOUCH</span><h3>Accessories <i>↗</i></h3></a>
+      </div>
+    </section>
+
+    <section class="shop-section section-pad" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">CURATED FOR YOUR EVERYDAY</p><h2>The latest pieces</h2></div><p class="shop-note">A little detail. A whole new feeling.</p></div>
+      <div class="filters" id="filters"><button class="filter active" data-filter="All">All pieces</button><button class="filter" data-filter="Clothing">Clothing</button><button class="filter" data-filter="Footwear">Footwear</button><button class="filter" data-filter="Accessories">Accessories</button></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="demo-note">Product names, photos and prices below are sample catalogue content. Replace them with your actual stock and supplier prices before launch.</p>
+    </section>
+
+    <section class="statement">
+      <div class="statement-image"></div><div class="statement-copy"><p class="eyebrow light">THE VELARI PHILOSOPHY</p><h2>Wear your<br><i>own story.</i></h2><p>Trends come and go. Personal style is forever. We believe getting dressed should feel like showing up as your best self.</p><a href="#story" class="button button-outline">GET TO KNOW US ↗</a></div>
+    </section>
+
+    <section class="story section-pad" id="story"><p class="eyebrow">A NOTE FROM VELARI</p><h2>Style beyond<br><i>trends.</i></h2><p>VELARI TRENDS is about expressing yourself without saying a word. We bring together statement pieces and everyday favourites for people who make their own rules.</p><div class="signature">VELARI TRENDS <span>✦</span></div></section>
+
+    <section class="newsletter section-pad"><p class="eyebrow">STAY IN THE KNOW</p><h2>Good style.<br><i>Good things ahead.</i></h2><p>New arrivals, style inspiration and exclusive updates.</p><a class="button button-dark" href="https://wa.me/2348122752997?text=Hi%20Velari%20Trends%2C%20I%27d%20love%20to%20get%20updates." target="_blank" rel="noopener">JOIN US ON WHATSAPP ↗</a></section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-main"><div class="footer-brand"><div class="brand-seal loader-seal"><img src="assets/velari-monogram.jpg" alt="VELARI TRENDS crown monogram"></div><h2>VELARI <i>TRENDS</i></h2><p>Style beyond trends.</p></div><div><p class="eyebrow light">VISIT / CONNECT</p><p>Abibu Oki Street, Uchendu Tower,<br>Mandilas, Lagos Island, Nigeria</p><a href="tel:+2348122752997">+234 812 275 2997</a><a href="https://wa.me/2348122752997" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div><div><p class="eyebrow light">FOLLOW THE STYLE</p><a href="https://www.tiktok.com/@velaritrends" target="_blank" rel="noopener">TikTok ↗</a><a href="https://instagram.com/velaritrends" target="_blank" rel="noopener">Instagram ↗</a><a href="#shop">Shop the collection ↗</a></div></div>
+    <div class="footer-bottom"><span>© 2026 VELARI TRENDS. ALL RIGHTS RESERVED.</span><span>MADE FOR YOUR MOMENTS ✦</span></div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div><button class="close-btn" id="bagClose" aria-label="Close bag">×</button></div>
+    <div class="bag-items" id="bagItems"><div class="empty-bag"><span>✦</span><h3>Your bag is waiting.</h3><p>Find something that feels like you.</p><button class="text-link" id="continueShopping">EXPLORE THE COLLECTION ↗</button></div></div>
+    <div class="bag-footer"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">₦0</strong></div><small>Delivery fee is confirmed separately before dispatch.</small><button class="button button-gold full-button" id="checkoutBtn">PROCEED TO CHECKOUT ↗</button><button class="whatsapp-checkout" id="whatsappOrder">ORDER VIA WHATSAPP</button></div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkoutBackdrop">
+    <section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="close-btn modal-close" id="checkoutClose" aria-label="Close checkout">×</button>
+      <p class="eyebrow">ALMOST YOURS</p><h2 id="checkoutTitle">Complete your order.</h2><p class="modal-intro">Enter your details to continue to secure payment.</p>
+      <form id="checkoutForm">
+        <label>Full name<input name="name" autocomplete="name" required placeholder="Your full name"></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label>Phone number<input name="phone" type="tel" autocomplete="tel" required placeholder="080..."></label>
+        <label>Delivery address<textarea name="address" rows="2" required placeholder="Your delivery address in Lagos"></textarea></label>
+        <div class="checkout-total"><span>Order total</span><strong id="checkoutTotal">₦0</strong></div>
+        <button class="button button-gold full-button" type="submit">PAY SECURELY WITH PAYSTACK ↗</button>
+        <p class="secure-note">🔒 Payments are processed by Paystack. Your card details are not stored on this website.</p>
+      </form>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
